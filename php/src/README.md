@@ -34,8 +34,8 @@ We use the [official PHP images](https://hub.docker.com/_/php) and add:
 - Composer
 - GD Library
 - Mailpit
-- Node/NPM (PHP Latest)
-- Wordpress CLI (PHP Latest)
+- Node/NPM (PHP 8.5 and 8.6)
+- Wordpress CLI (PHP 8.5 and 8.6)
 
 
 ## How do I make updates?

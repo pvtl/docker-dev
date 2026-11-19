@@ -41,14 +41,14 @@ You can enable as many versions of PHP as you like, but note that starting or up
 
 ## Why is `<xyz tool>` missing?
 
-Only the latest version of PHP has these tools installed:
+Only the PHP 8.5 and 8.6 containers have these tools installed:
 
-- Node.js (latest LTS) & NPM (latest)
-- PHPCS (with Wordpress code standards added)
+- Node.js (latest LTS) & NPM (latest), managed with NVM
 - Wordpress CLI
-- ZSH
 
-All other PHP containers will only have Composer installed.
+All other PHP containers only have Composer and Mailpit's `sendmail` installed.
+
+ZSH (with Oh My Zsh) is available in PHP 7.4 and above. PHP 7.3 and below use Bash.
 
 This was a deliberate decision in order to keep the PHP containers as small as possible, but still provide the convenience of having these tools available.
 

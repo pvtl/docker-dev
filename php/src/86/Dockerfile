@@ -1,4 +1,4 @@
-FROM php:8.6.0RC4-fpm-trixie
+FROM php:8.6-fpm-trixie
 
 LABEL maintainer.name="Pivotal Agency" \
       maintainer.email="tech@pvtl.io"
@@ -41,7 +41,8 @@ RUN apt update && apt install -y --no-install-recommends \
 COPY --from=ghcr.io/php/pie:bin /pie /usr/bin/pie
 
 # PHP Extensions
-# Use upstream development builds containing PHP 8.6 compatibility fixes.
+# The latest stable releases of memcached (3.4.0), redis (6.3.0) and Xdebug (3.5.x) don't install
+# on PHP 8.6 yet, so use upstream development builds. Switch back to stable releases once they ship.
 # PCOV does not yet support PHP 8.6; enable it once upstream support is released.
 RUN pie install php-memcached/php-memcached:dev-master \
   && pie install phpredis/phpredis:dev-develop \

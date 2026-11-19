@@ -30,25 +30,24 @@ It includes all the required dependencies for everyday PHP development with comm
 - PHP 8.5
     - Composer (latest)
     - Node.js (latest LTS) & NPM (latest)*
-    - PHPCS (with Wordpress code standards added)*
     - Wordpress CLI*
-    - ZSH*
+    - ZSH with Oh My Zsh (PHP 7.4 and above)
 - Mailpit
 - MariaDB 12.3
 
-<p><i>* Only available in latest PHP container</i></p>
+<p><i>* Only available in the PHP 8.5 and 8.6 containers</i></p>
 
 **Optional Services**
 
 - PostgreSQL 18.x
-- PHP 5.6, 7.x, 8.x, and 8.6 (prerelease)
+- PHP 5.6, 7.x, and 8.x
 - Memcached 1.x
 - Valkey 9.x (the open source fork of Redis)
 - Meilisearch 1.x
 - Typesense 30.x
 - [Blackfire (Agent)](https://blackfire.io/) (latest)
 
-These optional services (eg. PHP 7.4 for a legacy project) can be enabled by adding them to the `COMPOSE_FILE` list in `.env`. See `.env.example` for examples. PHP 8.6 is a prerelease and is only enabled when you add `opt/php86.yml`; PHP 8.5 remains the default stable version. Make sure you run `docker compose up -d --remove-orphans` after making changes to the `.env` file.
+These optional services (eg. PHP 7.4 for a legacy project) can be enabled by adding them to the `COMPOSE_FILE` list in `.env`. See `.env.example` for examples. PHP 8.5 remains the default version. PHP 8.6 is also available and can be enabled by adding `opt/php86.yml`. Make sure you run `docker compose up -d --remove-orphans` after making changes to the `.env` file.
 
 
 ## Prerequisites ⚠️

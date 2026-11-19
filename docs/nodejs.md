@@ -1,6 +1,6 @@
 # Node.js
 
-The latest LTS version of Node.js is pre-installed the newest PHP container.
+The latest LTS version of Node.js is pre-installed in the PHP 8.5 and 8.6 containers.
 
 This was a deliberate decision in order to keep the PHP containers as small as possible, but still provide the convenience of having these tools available.
 
